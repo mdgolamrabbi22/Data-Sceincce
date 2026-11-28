@@ -1,0 +1,127 @@
+Phython roadmap 
+
+1. variable and data types 
+--int
+--float
+--str
+--bool
+--none
+-----------
+--type()
+--type casting
+--input()
+
+2.Operator
+--Arithmatic operator
+--Assignment operator
+--logical operator
+--comparison operator
+
+3.Conditional Statement 
+--if
+--elif
+--else
+--Nested if
+--Ternary Operator
+
+4.Loop
+--for
+--while
+--range()
+--break
+--continue
+--pass
+--nested loop
+
+5.Data Structure
+--1.List
+---append()
+---insert()
+---remove()
+---pop()
+---sort()
+---reverse()
+---index()
+---count()
+---indexing()
+---slicing()
+---nested List()
+---list Comprehension()
+--2.Tuple
+---packing
+---unpacking
+--3.Set
+---add()
+---remove()
+---union
+---intersection
+---difference 
+--4.Dictionary
+---keys()
+---values()
+---items()
+---get()
+---update()
+---pop()
+
+6.Function
+--parameter
+--argument
+--return
+--dafault parameter 
+--keyword argument
+--args
+--kwargs
+--scope
+--local/global variable
+--lamda function
+
+7.String Manupulation
+--upper()
+--lower()
+--strip()
+--replace()
+--split()
+--join()
+--find()
+--stratswith()
+--endswith()
+--f-string()
+
+8.File Handling
+--read
+--write
+--append
+--with open()
+--TXT
+--CSV
+--JSON
+
+9.Exception Handling
+--try
+--except
+--else
+--finally
+--raise
+
+10.OOP
+--Class
+--Object
+--Constructor
+--_init_
+--instance Variable
+--class variable
+--Methoud 
+--Inheritance
+--Encapsulation
+--Polymorphism
+--Abstraction
+
+11.Modules and package
+--import
+--from ... import
+--create module
+--package
+--_name_ == "_main_"
+--math module 
+
