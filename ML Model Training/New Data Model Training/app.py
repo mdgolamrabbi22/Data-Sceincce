@@ -44,7 +44,7 @@ def load_model():
 
 model, ranges, score = load_model()
 
-st.title("🚗 Car Mileage (MPG) Predictor")
+st.title("🚗 Bike Mileage (MPG) Predictor")
 st.write("Gari-r specification din, model mileage predict korbe.")
 
 col1, col2 = st.columns(2)
