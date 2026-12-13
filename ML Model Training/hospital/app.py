@@ -144,7 +144,7 @@ except FileNotFoundError:
     st.error("Model.pkl not found. Put it in the same folder as app.py.")
     st.stop()
 
-# Same values StandardScaler learned from x_train in the notebook
+
 # (test_size=0.2, random_state=42). Order: age, sex, bmi, children, smoker, region
 MEAN = np.array([39.357009345794395, 0.5121495327102804, 30.560397196261682,
                  1.1074766355140186, 0.205607476635514, 1.5084112149532711])
